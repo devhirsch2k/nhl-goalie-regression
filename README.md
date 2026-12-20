@@ -1,4 +1,3 @@
-[README (1).md](https://github.com/user-attachments/files/36620619/README.1.md)
 # Do Workload and Usage Explain NHL Goaltender Save Percentage?
 
 A regression analysis of 2025–26 NHL goaltenders that tests whether **shots faced per 60 minutes** (workload) and **games played** (usage) explain differences in **save percentage**.
